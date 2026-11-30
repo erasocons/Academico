@@ -4,7 +4,7 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 ---
 
-## 📘 Fundamentos
+# 📘 Fundamentos
 
 - `01_data_analytics_introduction.ipynb`: Conceptos básicos, tipos de analítica (descriptiva, predictiva, prescriptiva).
 - `02_data_analyst_workflow.ipynb`: Ciclo de vida de un proyecto analítico.
@@ -14,11 +14,12 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 ---
 
-## 🛠️ Herramientas
-- Manejo de datos con **Pandas** y **NumPy**.  
-- Visualización con **Matplotlib** y **Seaborn**.  
-- Uso de **SQL** para consultas y bases de datos.  
-- Integración con Excel y hojas de cálculo.  
+## 🛠️ Fundamentos de python
+    - `Introduccion_Python.ipynb`: Sintaxis básica, variables, estructuras de control.
+    - `06_functions.ipynb`: Funciones, parámetros y retornos.
+    - `08_dictionaries.ipynb`: Estructuras clave-valor.
+    - `10_comprehensions.ipynb`: List/dict comprehensions.
+    - `Entorno_Jupyter.ipynb`: Uso de notebooks, buenas prácticas y Colab.
 
 ---
 
