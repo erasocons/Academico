@@ -5,11 +5,12 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 ---
 
 ## 📘 Fundamentos
-- Descubriendo el Poder de la Analítica de Datos.
-- Terminos de uso recurrente y preguntas comunes en analítica de datos.
-- LOS DATOS.
-- Introducción a Python y Jupyter Notebooks.  
-- Buenas prácticas de trabajo con datos.  
+
+- `01_data_analytics_introduction.ipynb`: Conceptos básicos, tipos de analítica (descriptiva, predictiva, prescriptiva).
+- `02_data_analyst_workflow.ipynb`: Ciclo de vida de un proyecto analítico.
+- `03_types_of_data.ipynb`: Estructurados vs. no estructurados, tipos de variables.
+- `04_dimensions_measures_metrics.ipynb`: Métricas vs. dimensiones.
+- `05_kpis_and_business_metrics.ipynb`: Definición de KPIs, cohortes y funnels.
 
 ---
 
