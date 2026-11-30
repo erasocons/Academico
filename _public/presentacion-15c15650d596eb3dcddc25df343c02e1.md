@@ -6,20 +6,21 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 # 📘 Fundamentos
 
-    - **Introducción a la Analítica de Datos:** Conceptos básicos y tipos de analítica: descriptiva, predictiva y prescriptiva.
-    - **Flujo de Trabajo del Analista:** Etapas del ciclo de vida de un proyecto analítico.
-    - **Tipos de Datos:** Diferencias entre datos estructurados y no estructurados, y tipos de variables.
-    - **Dimensiones, Medidas y Métricas:** Comprensión de sus diferencias y usos.
-    - **KPIs y Métricas de Negocio:** Definición de indicadores clave, cohortes y funnels.
+- **Introducción a la Analítica de Datos:** Conceptos básicos y tipos de analítica: descriptiva, predictiva y prescriptiva.
+- **Flujo de Trabajo del Analista:** Etapas del ciclo de vida de un proyecto analítico.
+- **Tipos de Datos:** Diferencias entre datos estructurados y no estructurados, y tipos de variables.
+- **Dimensiones, Medidas y Métricas:** Comprensión de sus diferencias y usos.
+- **KPIs y Métricas de Negocio:** Definición de indicadores clave, cohortes y funnels.
 
 ---
 
 ## 🛠️ Fundamentos de python
-    - `Introduccion_Python.ipynb`: Sintaxis básica, variables, estructuras de control.
-    - `06_functions.ipynb`: Funciones, parámetros y retornos.
-    - `08_dictionaries.ipynb`: Estructuras clave-valor.
-    - `10_comprehensions.ipynb`: List/dict comprehensions.
-    - `Entorno_Jupyter.ipynb`: Uso de notebooks, buenas prácticas y Colab.
+
+- **Introducción a Python:** Sintaxis básica, variables y estructuras de control.
+- **Funciones:** Creación de funciones, parámetros y valores de retorno.
+- **Diccionarios:** Manejo de estructuras de datos clave-valor.
+- **Comprehensions:** Uso de list comprehensions y dict comprehensions.
+- **Entorno Jupyter:** Uso de notebooks, buenas prácticas y Google Colab.
 
 ---
 
