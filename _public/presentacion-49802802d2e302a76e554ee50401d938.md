@@ -6,11 +6,11 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 # 📘 Fundamentos
 
-- `01_data_analytics_introduction.ipynb`: Conceptos básicos, tipos de analítica (descriptiva, predictiva, prescriptiva).
-- `02_data_analyst_workflow.ipynb`: Ciclo de vida de un proyecto analítico.
-- `03_types_of_data.ipynb`: Estructurados vs. no estructurados, tipos de variables.
-- `04_dimensions_measures_metrics.ipynb`: Métricas vs. dimensiones.
-- `05_kpis_and_business_metrics.ipynb`: Definición de KPIs, cohortes y funnels.
+    - **Introducción a la Analítica de Datos:** Conceptos básicos y tipos de analítica: descriptiva, predictiva y prescriptiva.
+    - **Flujo de Trabajo del Analista:** Etapas del ciclo de vida de un proyecto analítico.
+    - **Tipos de Datos:** Diferencias entre datos estructurados y no estructurados, y tipos de variables.
+    - **Dimensiones, Medidas y Métricas:** Comprensión de sus diferencias y usos.
+    - **KPIs y Métricas de Negocio:** Definición de indicadores clave, cohortes y funnels.
 
 ---
 
