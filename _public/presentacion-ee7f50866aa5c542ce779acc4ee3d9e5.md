@@ -24,15 +24,16 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 ---
 
-## 📊 Análisis
-- Limpieza y preparación de datos.  
-- Transformaciones y normalización.  
-- Exploración de patrones y relaciones.  
-- Construcción de dashboards interactivos.  
+## 📊 Computación Numérica con NumPy
+
+- **Introducción a NumPy:** Arrays de NumPy y comparación con listas de Python.
+- **Arrays de NumPy:** Indexación y slicing multidimensional.
+- **Broadcasting:** Operaciones vectorizadas y broadcasting entre arrays.
+- **Estadística con NumPy:** Operaciones estadísticas aplicadas a arrays.
 
 ---
 
-## 📈 Estadística y Probabilidad
+## 📈 Manipulación de Datos con Pandas
 - Estadística descriptiva: media, mediana, desviación estándar.  
 - Probabilidad básica y distribuciones.  
 - Inferencia estadística y pruebas de hipótesis.  
