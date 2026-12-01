@@ -34,9 +34,12 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 ---
 
 ## 📈 Manipulación de Datos con Pandas
-- Estadística descriptiva: media, mediana, desviación estándar.  
-- Probabilidad básica y distribuciones.  
-- Inferencia estadística y pruebas de hipótesis.  
+
+- **Fundamentos de Pandas:** Series, DataFrames y operaciones básicas.
+- **Filtrado de Datos:** Selección y filtrado avanzado de información.
+- **Agrupamiento y Agregación:** Agrupaciones y cálculos mediante `groupby`.
+- **Combinación de Datos:** Unión y combinación de datasets.
+- **Funciones de Ventana:** Aplicación de funciones de ventana en Pandas.
 
 ---
 
