@@ -50,11 +50,11 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 - **SQL Avanzado:** Funciones de ventana, análisis de cohortes y funnels.
 ---
 
-## 🚀 Proyectos y Portfolio
-- Proyecto final con dataset real (ej. Kaggle).  
-- Documentación y reporte de resultados.  
-- Presentación profesional del análisis.  
-- Construcción de un **portfolio online** para mostrar tus habilidades.  
+## 🚀 Estadística Aplicada
+
+- **Estadística Descriptiva:** Media, mediana, desviación estándar y percentiles.
+- **Probabilidad Básica:** Distribuciones, regla de Bayes e independencia.
+- **Inferencia Estadística:** Intervalos de confianza, pruebas de hipótesis y p-values.
 
 ---
 
