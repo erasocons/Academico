@@ -43,11 +43,11 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 
 ---
 
-## 💼 Analítica de Negocio
-- Aplicaciones en marketing, finanzas y logística.  
-- Casos de uso en empresas reales.  
-- Cómo comunicar resultados a stakeholders.  
+## 💼 SQL (El lenguaje del dato)
 
+- **SQL Básico:** Consultas con `SELECT`, `WHERE`, `ORDER BY` y `CASE WHEN`.
+- **SQL Intermedio:** Funciones de agregación, `INNER JOIN` y CTEs.
+- **SQL Avanzado:** Funciones de ventana, análisis de cohortes y funnels.
 ---
 
 ## 🚀 Proyectos y Portfolio
