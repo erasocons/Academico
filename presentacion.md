@@ -30,6 +30,14 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 - **Comprehensions:** Uso de list comprehensions y dict comprehensions.
 - **Entorno Jupyter:** Uso de notebooks, buenas prácticas y Google Colab.
 
+# Python Fundamentals
+
+- `Introduccion_Python.ipynb`: Sintaxis básica, variables, estructuras de control.
+- `06_functions.ipynb`: Funciones, parámetros y retornos.
+- `08_dictionaries.ipynb`: Estructuras clave-valor.
+- `10_comprehensions.ipynb`: List/dict comprehensions.
+- `Entorno_Jupyter.ipynb`: Uso de notebooks, buenas prácticas y Colab.
+
 ---
 
 ## 📊 Computación Numérica con NumPy
