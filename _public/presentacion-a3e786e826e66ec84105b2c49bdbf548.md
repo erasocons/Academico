@@ -57,5 +57,12 @@ Bienvenido a este recorrido. Este sitio está diseñado como un **viaje paso a p
 - **Inferencia Estadística:** Intervalos de confianza, pruebas de hipótesis y p-values.
 
 ---
+# Visualización de Datos & Storytelling
+
+- **Matplotlib:** Creación de gráficos fundamentales.
+- **Seaborn:** Visualizaciones estadísticas y principios de diseño visual.
+- **Dashboards:** Creación de dashboards interactivos con Streamlit o Gradio.
+- **Data Storytelling:** Comunicación estratégica de insights para stakeholders.
+
 
 👉 Este roadmap está pensado para que avances de manera **progresiva y práctica**, construyendo conocimientos sólidos en cada etapa y aplicándolos en proyectos reales. Al final, tendrás no solo las competencias técnicas, sino también un **portfolio** que demuestre tu capacidad como **Data Analyst**.
